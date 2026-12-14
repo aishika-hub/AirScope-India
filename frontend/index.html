@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1d3a">
+  <title>AirScope India | CPCB Air Quality Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="AirScope India home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span>AirScope<span class="brand-light"> India</span><small>ENVIRONMENT INTELLIGENCE</small></span>
+    </a>
+    <nav><a class="active" href="#overview">Overview</a><a href="#analytics">Analytics</a><a href="#stations">Stations</a></nav>
+    <div class="top-status"><i></i> CPCB DATASET</div>
+  </header>
+
+  <main class="shell" id="overview">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-line"></span> INDIA AIR QUALITY INTELLIGENCE</div>
+        <h1>See the air.<br><span>Understand the impact.</span></h1>
+        <p class="hero-text">A multi-city view of reported air pollutant measurements from monitoring stations across India.</p>
+        <div class="hero-actions"><a class="primary-link" href="#analytics">Explore analytics <span>↗</span></a><span class="hero-caption">Powered by CPCB data · India</span></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="globe"><div class="globe-grid"></div><div class="globe-shine"></div><span class="globe-dot dot-a"></span><span class="globe-dot dot-b"></span><span class="globe-dot dot-c"></span><span class="globe-dot dot-d"></span></div>
+        <div class="float-chip chip-top"><span class="chip-pulse"></span> MONITORING INDIA</div>
+        <div class="float-chip chip-bottom"><b>6</b><span>pollutant<br>indicators</span></div>
+      </div>
+    </section>
+
+    <section class="control-strip">
+      <div class="data-stamp"><span class="stamp-icon">◷</span><div><small>DATA SNAPSHOT</small><strong id="updated">Waiting for CPCB data…</strong></div></div>
+      <div class="control-right"><span class="source-label"><i></i> CPCB / data.gov.in</span><button id="refreshBtn" class="refresh-button"><span>↻</span> Refresh dashboard</button></div>
+    </section>
+    <p id="status" class="status-line" role="status">Preparing your air-quality dashboard…</p>
+
+    <section class="section-heading">
+      <div><span class="section-kicker">THE BIG PICTURE</span><h2>India at a glance</h2><p>Summary of the available station measurements in this downloaded dataset.</p></div>
+      <span class="section-index">01 / OVERVIEW</span>
+    </section>
+    <section class="metrics-grid">
+      <article class="metric-card metric-blue"><div class="metric-top"><span>MONITORING STATIONS</span><span class="metric-icon">⌖</span></div><strong id="stationCount">—</strong><div class="metric-foot"><span class="metric-dot"></span> Stations with supported readings</div></article>
+      <article class="metric-card metric-violet"><div class="metric-top"><span>CITIES COVERED</span><span class="metric-icon">◎</span></div><strong id="cityCount">—</strong><div class="metric-foot">Distinct cities in the dataset</div></article>
+      <article class="metric-card metric-cyan"><div class="metric-top"><span>AVERAGE PM2.5</span><span class="metric-icon">◌</span></div><strong id="averagePM25">—<small> µg/m³</small></strong><div class="metric-foot">Across stations reporting PM2.5</div></article>
+      <article class="metric-card metric-amber"><div class="metric-top"><span>AVERAGE PM10</span><span class="metric-icon">◍</span></div><strong id="averagePM10">—<small> µg/m³</small></strong><div class="metric-foot">Across stations reporting PM10</div></article>
+    </section>
+
+    <section class="analytics-layout" id="analytics">
+      <article class="surface-card chart-card">
+        <div class="card-heading"><div><span class="section-kicker">CITY COMPARISON</span><h3>Particulate matter by city</h3><p>Average PM2.5 and PM10 across available stations in each city.</p></div><span class="chart-badge">µg/m³</span></div>
+        <div class="legend"><span><i class="legend-blue"></i> PM2.5</span><span><i class="legend-cyan"></i> PM10</span></div>
+        <div class="chart-area"><canvas id="cityChart"></canvas><div id="chartEmpty" class="chart-empty">City comparison will appear when readings are loaded.</div></div>
+      </article>
+      <aside class="surface-card insight-card">
+        <span class="section-kicker">DATA EXPLORER</span><h3>What are we measuring?</h3><p class="insight-intro">Explore the pollutant indicators reported by monitoring stations.</p>
+        <div class="pollutant-list">
+          <div><span class="pollutant-symbol">PM</span><span><b>PM2.5</b><small>Fine particulate matter</small></span></div>
+          <div><span class="pollutant-symbol cyan">PM</span><span><b>PM10</b><small>Coarse particulate matter</small></span></div>
+          <div><span class="pollutant-symbol violet">N₂</span><span><b>NO₂</b><small>Nitrogen dioxide</small></span></div>
+          <div><span class="pollutant-symbol amber">S₂</span><span><b>SO₂</b><small>Sulphur dioxide</small></span></div>
+          <div><span class="pollutant-symbol green">CO</span><span><b>CO</b><small>Carbon monoxide</small></span></div>
+          <div><span class="pollutant-symbol pink">O₃</span><span><b>O₃</b><small>Ozone</small></span></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="surface-card station-card" id="stations">
+      <div class="card-heading station-heading"><div><span class="section-kicker">MONITORING NETWORK</span><h3>Station readings</h3><p>Browse the pollutant averages and latest reported update for each station.</p></div><label class="search-box"><span>⌕</span><input id="stationSearch" type="search" placeholder="Search city or station…" autocomplete="off"></label></div>
+      <div class="table-meta"><span id="tableCount">Waiting for readings</span><span>Values shown as reported in the CPCB dataset</span></div>
+      <div class="table-scroll"><table><thead><tr><th>LOCATION / STATION</th><th>LAST REPORTED</th><th>PM2.5</th><th>PM10</th><th>NO₂</th><th>SO₂</th><th>CO</th><th>O₃</th></tr></thead><tbody id="stationRows"><tr><td colspan="8" class="empty-cell">Loading station readings…</td></tr></tbody></table></div>
+      <div class="table-bottom"><span>Showing available station records</span><span class="table-note">— means no value was reported for that pollutant.</span></div>
+    </section>
+
+    <section class="data-note"><span class="note-icon">i</span><div><b>Understanding this dashboard</b><p>This project displays the <b>avg_value</b> pollutant measurements in the CPCB / data.gov.in JSON snapshot. These are not pre-calculated AQI values. Refreshing this page reprocesses the saved file; it does not download newer observations automatically. Download a fresh CPCB dataset to update the snapshot. The station timestamps indicate the source's reported update time.</p></div></section>
+  </main>
+  <footer><span class="footer-brand">AirScope India</span><span>Educational air-quality analytics project · C + Node.js</span><span>Source: <a href="https://data.gov.in/resource/real-time-air-quality-index-various-locations" target="_blank" rel="noreferrer">CPCB dataset on data.gov.in</a></span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>

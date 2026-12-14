@@ -1,0 +1,566 @@
+city,station,last_update,pm25,pm10,no2,so2,co,o3
+Tirupati,Vaikuntapuram  Tirupati - APPCB,14-12-2026 11:00:00,32,56,32,23,32,31
+Vijayawada,Rajiv Gandhi Park  Vijayawada - APPCB,14-12-2026 11:00:00,86,81,50,18,36,17
+Vijayawada,HB Colony  Vijayawada - APPCB,14-12-2026 11:00:00,52,54,13,19,39,13
+Vijayawada,Rajiv Nagar  Vijayawada - APPCB,14-12-2026 11:00:00,71,73,20,13,30,19
+Visakhapatnam,GVM Corporation  Visakhapatnam - APPCB,14-12-2026 11:00:00,154,148,74,21,17,
+Visakhapatnam,Kailasapuram  Visakhapatnam-Port Authority,14-12-2026 11:00:00,112,,21,,,9
+Visakhapatnam,Pandurangapuram  Visakhapatnam-APPCB,14-12-2026 11:00:00,96,90,37,27,,2
+Chittoor,Gangineni Cheruvu  Chittoor - APPCB,14-12-2026 11:00:00,65,64,17,15,21,38
+Eluru,District Court  Eluru - APPCB,14-12-2026 11:00:00,45,50,23,18,28,19
+Guntur,Rajendra Nagar North  Guntur - APPCB,14-12-2026 11:00:00,67,79,41,12,19,13
+Kakinada,Rama Rao Peta  Kakinada - APPCB,14-12-2026 11:00:00,66,58,38,18,101,19
+Kurnool,Sita Rama Nagar  Kurnool - APPCB,14-12-2026 11:00:00,53,54,47,12,21,22
+Machilipatnam,Srinivas Nagar Colony  Machilipatnam - APPCB,14-12-2026 11:00:00,68,70,34,12,28,19
+Banka,Mallicktola  Banka-BSPCB,14-12-2026 11:00:00,,,41,5,58,44
+Begusarai,Lohiyanagar  Begusarai - BSPCB,14-12-2026 11:00:00,125,133,9,15,41,23
+Bettiah,Kamalnath Nagar  Bettiah - BSPCB,14-12-2026 11:00:00,25,31,27,21,37,15
+Bhagalpur,Mayaganj  Bhagalpur - BSPCB,14-12-2026 11:00:00,228,164,5,65,11,9
+Bhagalpur,DM Office_Kachari Chowk  Bhagalpur - BSPCB,14-12-2026 11:00:00,209,128,21,22,61,30
+Bihar Sharif,D M Colony  Bihar Sharif - BSPCB,14-12-2026 11:00:00,122,123,9,7,6,2
+Nellore,Ambedkar Nagar  Nellore - APPCB,14-12-2026 11:00:00,49,46,29,12,6,17
+Ongole,Jakrama Nagar  Ongole - APPCB,14-12-2026 11:00:00,52,48,18,6,12,18
+Rajamahendravaram,Anand Kala Kshetram  Rajamahendravaram - APPCB,14-12-2026 11:00:00,83,87,17,6,51,18
+Srikakulam,Chinna Bharatham Colony  Srikakulam - APPCB,14-12-2026 11:00:00,92,78,72,10,21,37
+Tirumala,Toll Gate  Tirumala - APPCB,14-12-2026 11:00:00,51,40,78,3,21,19
+Buxar,Charitra Van  Buxar - BSPCB,14-12-2026 11:00:00,147,104,9,32,25,7
+Darbhanga,Town Hall - Lal Bagh  Darbhanga - BSPCB,14-12-2026 11:00:00,188,132,25,10,18,23
+Gaya,Kareemganj  Gaya - BSPCB,14-12-2026 11:00:00,114,140,4,44,35,22
+Gaya,Collectorate  Gaya - BSPCB,14-12-2026 11:00:00,162,,9,7,11,28
+Gopalganj,Samrat Ashok Nagar  Gopalganj-BSPCB,14-12-2026 11:00:00,94,83,33,1,109,13
+Guwahati,LGBI Airport  Guwahati - PCBA,14-12-2026 11:00:00,63,46,14,15,12,14
+Nalbari,Bata Chowk  Nalbari - PCBA,14-12-2026 11:00:00,58,52,14,8,21,19
+Sivasagar,Girls College  Sivasagar - PCBA,14-12-2026 11:00:00,46,40,19,8,26,13
+Araria,Kharahiya Basti  Araria - BSPCB,14-12-2026 11:00:00,196,118,14,24,25,14
+Arrah,New DM Office  Arrah - BSPCB,14-12-2026 11:00:00,164,125,7,5,59,8
+Kiul,Forest Office   Kiul - BSPCB,14-12-2026 11:00:00,216,208,26,4,10,29
+Manguraha,Forest Rest House  Manguraha - BSPCB,14-12-2026 11:00:00,93,95,1,16,31,27
+Motihari,Gandak Colony  Motihari - BSPCB,14-12-2026 11:00:00,,,,,22,58
+Muzaffarpur,Muzaffarpur Collectorate  Muzaffarpur - BSPCB,14-12-2026 11:00:00,99,,4,5,25,25
+Muzaffarpur,Buddha Colony  Muzaffarpur - BSPCB,14-12-2026 11:00:00,119,88,23,8,31,26
+Hajipur,Industrial Area  Hajipur - BSPCB,14-12-2026 11:00:00,110,82,33,11,60,19
+Jamui,DFO Office Campus   Jamui - BSPCB,14-12-2026 11:00:00,,,22,9,61,55
+Katihar,Mirchaibari  Katihar - BSPCB,14-12-2026 11:00:00,93,89,9,16,52,14
+Kishanganj,SDM Office_Khagra  Kishanganj - BSPCB,14-12-2026 11:00:00,68,113,8,8,41,33
+Byrnihat,Central Academy for SFS  Byrnihat - PCBA,14-12-2026 11:00:00,256,156,7,32,54,11
+Guwahati,Railway Colony  Guwahati - PCBA,14-12-2026 11:00:00,331,192,,19,67,19
+Guwahati,Pan Bazaar  Guwahati - PCBA,14-12-2026 11:00:00,289,225,2,65,42,11
+Guwahati,IITG  Guwahati - PCBA,14-12-2026 11:00:00,,,2,35,94,3
+Amaravati,Secretariat  Amaravati - APPCB,14-12-2026 11:00:00,62,90,30,2,26,11
+Anantapur,Gulzarpet  Anantapur - APPCB,14-12-2026 11:00:00,109,106,31,14,28,17
+Delhi,Vivek Vihar  Delhi - DPCC,14-12-2026 11:00:00,274,148,45,25,17,9
+Delhi,Badarpur  Delhi-DPCC,14-12-2026 11:00:00,94,89,17,2,43,4
+Delhi,Rohini  Delhi - DPCC,14-12-2026 11:00:00,288,148,37,9,52,16
+Delhi,Okhla Phase-2  Delhi - DPCC,14-12-2026 11:00:00,223,135,48,12,35,8
+Delhi,Sri Aurobindo Marg  Delhi - DPCC,14-12-2026 11:00:00,199,125,42,39,61,8
+Delhi,Najafgarh  Delhi - DPCC,14-12-2026 11:00:00,172,108,68,19,31,16
+Delhi,Mandir Marg  Delhi - DPCC,14-12-2026 11:00:00,254,136,95,18,116,13
+Delhi,Wazirpur  Delhi - DPCC,14-12-2026 11:00:00,282,174,51,6,69,8
+Delhi,Mundka  Delhi - DPCC,14-12-2026 11:00:00,286,157,76,6,41,7
+Delhi,Aya Nagar  Delhi - IITM,14-12-2026 11:00:00,145,97,10,,27,24
+Delhi,Burari  Delhi-DPCC,14-12-2026 11:00:00,133,137,57,14,19,20
+Delhi,IGNOU_Maidan Garhi  Delhi - DPCC,14-12-2026 11:00:00,125,130,33,5,62,30
+Delhi,Uttam Nagar  Delhi-DPCC,14-12-2026 11:00:00,,144,7,3,31,27
+Delhi,NSUT Jaffarpur  Delhi - DPCC,14-12-2026 11:00:00,123,93,29,5,66,18
+Delhi,Talkatora Garden  Delhi - DPCC,14-12-2026 11:00:00,147,,15,2,31,3
+Delhi,Lodhi Road  Delhi - IITM,14-12-2026 11:00:00,89,116,41,15,,
+Patna,Rajbansi Nagar  Patna - BSPCB,14-12-2026 11:00:00,38,77,27,12,29,6
+Purnia,Mariam Nagar  Purnia - BSPCB,14-12-2026 11:00:00,132,113,18,20,70,6
+Rajgir,Dangi Tola  Rajgir - BSPCB,14-12-2026 11:00:00,207,113,14,3,43,7
+Saharsa,Police Line  Saharsa - BSPCB,14-12-2026 11:00:00,109,201,7,16,38,19
+Samastipur,DM Office_Kasipur  Samastipur - BSPCB,14-12-2026 11:00:00,38,46,8,13,33,6
+Sasaram,Dada Peer  Sasaram - BSPCB,14-12-2026 11:00:00,88,94,7,,,
+Sheohar,Collectorate Building  Sheohar-BSPCB,14-12-2026 11:00:00,79,96,30,4,47,19
+Delhi,Tikri Kalan  Delhi-DPCC,14-12-2026 11:00:00,186,115,44,5,32,16
+Delhi,Ghummanhera  Delhi-DPCC,14-12-2026 11:00:00,106,126,48,3,97,4
+Delhi,Dwarka-Sector 8  Delhi - DPCC,14-12-2026 11:00:00,249,140,48,4,71,10
+Delhi,Dr. Karni Singh Shooting Range  Delhi - DPCC,14-12-2026 11:00:00,230,133,23,9,28,17
+Delhi,IIT Delhi  Delhi - IITM,14-12-2026 11:00:00,142,117,42,,31,15
+Delhi,Chhawla  Delhi-DPCC,14-12-2026 11:00:00,88,122,20,6,46,64
+Delhi,CRRI Mathura Road  Delhi - IITM,14-12-2026 11:00:00,156,137,15,,19,12
+Delhi,Vasundhara Enclave  Delhi - DPCC,14-12-2026 11:00:00,,125,34,6,55,1
+Delhi,Major Dhyan Chand National Stadium  Delhi - DPCC,14-12-2026 11:00:00,250,138,51,16,55,9
+Delhi,IHBAS  Dilshad Garden  Delhi - CPCB,14-12-2026 11:00:00,107,86,27,7,35,9
+Delhi,Nehru Nagar  Delhi - DPCC,14-12-2026 11:00:00,278,158,37,12,26,10
+Delhi,Patparganj  Delhi - DPCC,14-12-2026 11:00:00,248,150,47,5,77,15
+Delhi,Jawaharlal Nehru Stadium  Delhi - DPCC,14-12-2026 11:00:00,275,141,75,39,48,12
+Bhilai,32Bungalows  Bhilai - CECB,14-12-2026 11:00:00,49,53,33,9,3,8
+Bilaspur,Mangala  Bilaspur - NTPC,14-12-2026 11:00:00,49,54,17,15,15,
+Chhal,Nawapara SECL Colony  Chhal - CECB,14-12-2026 11:00:00,73,98,8,9,27,37
+Korba,Rampur  Korba - CECB,14-12-2026 11:00:00,39,54,21,25,15,56
+Korba,Urja Nagar  Korba - CECB,14-12-2026 11:00:00,23,33,15,8,15,11
+Milupara,Govt. Higher Secondary School  Milupara - CECB,14-12-2026 11:00:00,,,,,,71
+Sitamarhi,Dumra  Sitamardhi - BSPCB,14-12-2026 11:00:00,60,91,1,11,79,17
+Siwan,Chitragupta Nagar  Siwan - BSPCB,14-12-2026 11:00:00,35,42,2,9,65,7
+Chandigarh,Sector-53  Chandigarh - CPCC,14-12-2026 11:00:00,60,65,19,15,20,5
+Chandigarh,Sector 22  Chandigarh - CPCC,14-12-2026 11:00:00,83,70,35,6,53,19
+Chandigarh,Sector-25  Chandigarh - CPCC,14-12-2026 11:00:00,42,45,18,5,16,4
+Bhilai,Hathkhoj  Bhilai - CECB,14-12-2026 11:00:00,47,52,34,22,14,3
+Raipur,Siltara Phase-II  Raipur - CECB,14-12-2026 11:00:00,54,82,14,6,36,6
+Tumidih,OP Jindal Industrial Park  Tumidih - CECB,14-12-2026 11:00:00,83,84,47,7,26,5
+Delhi,Sonia Vihar  Delhi - DPCC,14-12-2026 11:00:00,288,146,43,8,10,9
+Muzaffarpur,MIT-Daudpur Kothi  Muzaffarpur - BSPCB,14-12-2026 11:00:00,75,81,6,23,12,7
+Patna,Muradpur  Patna - BSPCB,14-12-2026 11:00:00,70,109,12,12,35,15
+Patna,Govt. High School Shikarpur  Patna - BSPCB,14-12-2026 11:00:00,67,61,26,10,44,29
+Patna,Samanpura  Patna - BSPCB,14-12-2026 11:00:00,106,123,12,2,39,29
+Patna,IGSC Planetarium Complex  Patna - BSPCB,14-12-2026 11:00:00,91,,20,52,61,155
+Ambala,Patti Mehar  Ambala - HSPCB,14-12-2026 11:00:00,86,91,18,54,59,33
+Bahadurgarh,Arya Nagar  Bahadurgarh - HSPCB,14-12-2026 11:00:00,158,115,7,8,24,8
+Ballabgarh,Nathu Colony  Ballabgarh - HSPCB,14-12-2026 11:00:00,129,143,20,5,86,3
+Bhiwani,H.B. Colony  Bhiwani - HSPCB,14-12-2026 11:00:00,,,7,3,7,14
+Charkhi Dadri,Mini Secretariat  Charkhi Dadri - HSPCB,14-12-2026 11:00:00,93,104,15,8,107,23
+Dharuhera,Municipal Corporation Office  Dharuhera -  HSPCB,14-12-2026 11:00:00,200,143,38,3,28,20
+Faridabad,Sector 11  Faridabad - HSPCB,14-12-2026 11:00:00,90,105,31,8,56,6
+Faridabad,New Industrial Town  Faridabad - HSPCB,14-12-2026 11:00:00,59,63,25,8,58,14
+Faridabad,Sector 30  Faridabad - HSPCB,14-12-2026 11:00:00,73,87,38,2,26,19
+Gurugram,Vikas Sadan  Gurugram - HSPCB,14-12-2026 11:00:00,154,115,7,23,28,9
+Gurugram,Sector-51  Gurugram - HSPCB,14-12-2026 11:00:00,142,110,40,6,32,22
+Gurugram,Teri Gram  Gurugram - HSPCB,14-12-2026 11:00:00,185,160,40,9,39,8
+Gurugram,NISE Gwal Pahari  Gurugram - IITM,14-12-2026 11:00:00,126,119,33,,42,23
+Hisar,Urban Estate-II  Hisar - HSPCB,14-12-2026 11:00:00,19,104,25,23,48,46
+Jind,Police Lines  Jind - HSPCB,14-12-2026 11:00:00,79,89,19,28,6,10
+Delhi,ITO  Delhi - CPCB,14-12-2026 11:00:00,251,117,55,32,94,20
+Delhi,Karala  Delhi-DPCC,14-12-2026 11:00:00,89,154,55,3,13,7
+Delhi,Narela  Delhi - DPCC,14-12-2026 11:00:00,,151,17,14,31,6
+Delhi,Maidan Garhi  Delhi-DPCC,14-12-2026 11:00:00,85,73,15,4,45,30
+Delhi,North Campus  DU  Delhi - IITM,14-12-2026 11:00:00,181,127,43,,59,38
+Delhi,Alipur  Delhi - DPCC,14-12-2026 11:00:00,218,152,32,4,31,7
+Delhi,Ghoga  Delhi-DPCC,14-12-2026 11:00:00,93,169,32,8,46,7
+Delhi,IGI Airport (T3)  Delhi - IITM,14-12-2026 11:00:00,126,94,39,,31,16
+Ahmedabad,Rakhial  Ahmedabad - IITM,14-12-2026 11:00:00,72,105,80,28,22,20
+Ahmedabad,SAC ISRO Satellite  Ahmedabad - IITM,14-12-2026 11:00:00,64,101,28,6,29,17
+Ahmedabad,Chandkheda  Ahmedabad - IITM,14-12-2026 11:00:00,,,,,,21
+Ahmedabad,Gyaspur  Ahmedabad - IITM,14-12-2026 11:00:00,72,116,57,46,35,11
+Ahmedabad,Raikhad  Ahmedabad - IITM,14-12-2026 11:00:00,59,111,42,19,17,12
+Ahmedabad,SAC ISRO Bopal  Ahmedabad - IITM,14-12-2026 11:00:00,75,94,13,8,16,12
+Kaithal,Rishi Nagar  Kaithal - HSPCB,14-12-2026 11:00:00,80,94,21,57,72,3
+Karnal,Sector-12  Karnal - HSPCB,14-12-2026 11:00:00,77,91,15,15,68,8
+Kurukshetra,Sector-7  Kurukshetra - HSPCB,14-12-2026 11:00:00,107,110,3,3,24,16
+Mandikhera,General Hospital  Mandikhera(Nuh) - HSPCB,14-12-2026 11:00:00,60,51,43,15,18,61
+Narnaul,Shastri Nagar  Narnaul - HSPCB,14-12-2026 11:00:00,28,62,44,6,16,16
+Palwal,Shyam Nagar  Palwal - HSPCB,14-12-2026 11:00:00,52,53,16,5,62,12
+Delhi,JNU  Delhi - DPCC,14-12-2026 11:00:00,127,105,35,1,42,18
+Delhi,Burari Crossing  Delhi - IITM,14-12-2026 11:00:00,156,118,22,,45,8
+Delhi,Commonwealth Sports Complex  Delhi - DPCC,14-12-2026 11:00:00,149,108,29,5,44,12
+Delhi,Chandni Chowk  Delhi - IITM,14-12-2026 11:00:00,214,126,44,14,81,12
+Delhi,NSIT Dwarka  Delhi - CPCB,14-12-2026 11:00:00,142,99,61,11,55,17
+Delhi,Punjabi Bagh  Delhi - DPCC,14-12-2026 11:00:00,278,165,73,31,24,7
+Delhi,Jharoda Kalan  Delhi-DPCC,14-12-2026 11:00:00,161,108,22,3,39,35
+Delhi,Sirifort  Delhi - CPCB,14-12-2026 11:00:00,283,148,45,16,35,12
+Delhi,Pusa  Delhi - IITM,14-12-2026 11:00:00,169,113,25,,19,11
+Nandesari,GIDC  Nandesari - Nandesari Ind. Association,14-12-2026 11:00:00,,,,,22,
+Rajkot,Mavdi  Rajkot - Nexteng Enviro,14-12-2026 11:00:00,117,119,81,13,49,22
+Surat,Katargam  Surat - Nexteng Enviro,14-12-2026 11:00:00,71,93,7,24,30,30
+Surat,Science Center  Surat - SMC,14-12-2026 11:00:00,190,112,27,24,100,
+Vapi,Phase-1 GIDC  Vapi - GPCB,14-12-2026 11:00:00,79,75,17,23,,7
+Vatva,Phase-4 GIDC  Vatva - GPCB,14-12-2026 11:00:00,115,112,26,24,23,12
+Ahmedabad,SVPI Airport Hansol  Ahmedabad - IITM,14-12-2026 11:00:00,59,123,25,5,10,18
+Ankleshwar,GIDC  Ankleshwar - GPCB,14-12-2026 11:00:00,137,,24,13,73,48
+Bhavnagar,Vidhyanagar  Bhavnagar - Nexteng Enviro,14-12-2026 11:00:00,52,78,56,9,50,19
+Gandhinagar,IIPHG Lekawada  Gandhinagar - IITM,14-12-2026 11:00:00,64,95,27,2,23,9
+Mehsana,Sadanand Nagar  Mehsana - Nexteng Enviro,14-12-2026 11:00:00,53,74,20,21,55,11
+Srinagar,Rajbagh  Srinagar - JKPCC,14-12-2026 11:00:00,37,51,19,3,13,
+Dhanbad,Sardar Patel Nagar  Dhanbad - JSPCB,14-12-2026 11:00:00,,,154,,56,36
+Jorapokhar,Tata Stadium  Jorapokhar - JSPCB,14-12-2026 11:00:00,97,122,8,,39,24
+Bagalkot,Vidayagiri  Bagalkot - KSPCB,14-12-2026 11:00:00,36,57,10,6,22,24
+Belgaum,Ramteerth Nagar  Belgaum - KSPCB,14-12-2026 11:00:00,59,74,47,12,22,19
+Bengaluru,Jigani  Bengaluru - KSPCB,14-12-2026 11:00:00,,,24,,28,18
+Bengaluru,Shivapura_Peenya  Bengaluru - KSPCB,14-12-2026 11:00:00,81,105,30,4,47,25
+Jabalpur,Marhatal  Jabalpur - MPPCB,14-12-2026 11:00:00,71,89,102,22,35,59
+Jabalpur,Suhagi  Jabalpur - JMC,14-12-2026 11:00:00,62,75,11,11,16,22
+Jabalpur,Gupteshwar  Jabalpur - JMC,14-12-2026 11:00:00,53,75,43,18,71,28
+Katni,Gole Bazar  Katni - MPPCB,14-12-2026 11:00:00,98,95,42,20,42,18
+Mandideep,Sector-D Industrial Area  Mandideep - MPPCB,14-12-2026 11:00:00,184,137,90,59,72,44
+Pithampur,Sector-2 Industrial Area  Pithampur - MPPCB,14-12-2026 11:00:00,163,139,13,23,57,18
+Sagar,Deen Dayal Nagar  Sagar - MPPCB,14-12-2026 11:00:00,71,57,33,3,24,
+Sagar,Civil Lines  Sagar - MPPCB,14-12-2026 11:00:00,84,,19,1,19,53
+Gwalior,City Center  Gwalior - MPPCB,14-12-2026 11:00:00,59,53,58,22,36,29
+Gwalior,Maharaj Bada  Gwalior - MPPCB,14-12-2026 11:00:00,93,117,28,9,41,66
+Indore,Regional Park  Indore - IMC,14-12-2026 11:00:00,39,34,2,13,49,4
+Indore,Airport Area  Indore - IMC,14-12-2026 11:00:00,22,79,18,18,69,6
+Indore,Residency Area  Indore - IMC,14-12-2026 11:00:00,59,53,17,5,35,8
+Indore,Maguda Nagar  Indore - IMC,14-12-2026 11:00:00,,,,,47,17
+Indore,Chhoti Gwaltoli  Indore - MPPCB,14-12-2026 11:00:00,55,95,74,12,35,56
+Jabalpur,Govindh Bhavan Colony  Jabalpur - JMC,14-12-2026 11:00:00,46,55,32,4,18,31
+Satna,Bandhavgar Colony  Satna - Birla Cement,14-12-2026 11:00:00,50,70,13,11,42,16
+Singrauli,Suryakiran Bhawan NCL  Singrauli - MPPCB,14-12-2026 11:00:00,82,138,,29,103,24
+Ujjain,Mahashweta Nagar  Ujjain - MPPCB,14-12-2026 11:00:00,114,93,45,11,30,57
+Ahmednagar,Tarakpur  Ahmednagar - MPCB,14-12-2026 11:00:00,57,82,13,3,36,24
+Akola,Ramdaspeth  Akola - MPCB,14-12-2026 11:00:00,53,61,13,8,33,31
+Alibaug,Chendhare  Alibag-MPCB,14-12-2026 11:00:00,60,94,48,14,96,33
+Mysuru,Hebbal 1st Stage  Mysuru - KSPCB,14-12-2026 11:00:00,53,88,18,9,7,35
+Ramanagara,Vijay Nagar  Ramanagara - KSPCB,14-12-2026 11:00:00,68,98,,18,49,20
+Udupi,Brahmagiri  Udupi - KSPCB,14-12-2026 11:00:00,39,50,4,9,91,13
+Yadgir,Collector Office  Yadgir - KSPCB,14-12-2026 11:00:00,68,96,6,13,23,48
+Thiruvananthapuram,Plammoodu  Thiruvananthapuram - Kerala PCB,14-12-2026 11:00:00,30,60,4,17,17,21
+Thiruvananthapuram,Kariavattom  Thiruvananthapuram - Kerala PCB,14-12-2026 11:00:00,34,55,6,6,22,30
+Thrissur,Corporation Ground  Thrissur - Kerala PCB,14-12-2026 11:00:00,57,63,9,0,16,29
+Chikkamagaluru,Kalyana Nagara  Chikkamagaluru - KSPCB,14-12-2026 11:00:00,,,,1,17,12
+Dharwad,Kalabhavan  Dharwad - KSPCB,14-12-2026 11:00:00,69,96,22,10,69,19
+Kalaburagi,Mahatma Basaveswar Colony  Kalaburgi - KSPCB,14-12-2026 11:00:00,22,32,13,4,33,12
+Koppal,Diwator Nagar  Koppal - KSPCB,14-12-2026 11:00:00,43,,30,,,2
+Panchgaon,Amity University  Panchgaon - IITM,14-12-2026 11:00:00,79,67,25,,80,16
+Panipat,Sector-18  Panipat - HSPCB,14-12-2026 11:00:00,85,69,14,51,29,22
+Rohtak,MD University  Rohtak - HSPCB,14-12-2026 11:00:00,123,98,11,11,38,16
+Sirsa,F-Block  Sirsa - HSPCB,14-12-2026 11:00:00,,,,,113,74
+Yamuna Nagar,Gobind Pura  Yamuna Nagar - HSPCB,14-12-2026 11:00:00,68,89,3,8,16,36
+Srinagar,Khunmoh  Srinagar - JKPCC,14-12-2026 11:00:00,52,74,23,4,,
+Leh,Skara Yokma  Leh - LPCC,14-12-2026 11:00:00,17,,,14,1,3
+Bhopal,T T Nagar  Bhopal - MPPCB,14-12-2026 11:00:00,96,103,34,21,31,52
+Damoh,Shrivastav Colony  Damoh - MPPCB,14-12-2026 11:00:00,,34,5,7,16,
+Dewas,Bhopal Chauraha  Dewas - MPPCB,14-12-2026 11:00:00,93,116,90,21,44,21
+Bengaluru,BTM Layout  Bengaluru - CPCB,14-12-2026 11:00:00,69,92,23,,62,18
+Bengaluru,Hombegowda Nagar  Bengaluru - KSPCB,14-12-2026 11:00:00,127,95,33,13,20,
+Navi Mumbai,Nerul  Navi Mumbai - MPCB,14-12-2026 11:00:00,22,,17,,,
+Navi Mumbai,Sanpada  Navi Mumbai - MPCB,14-12-2026 11:00:00,35,78,,2,32,17
+Navi Mumbai,Sector-2E Kalamboli  Navi Mumbai - MPCB,14-12-2026 11:00:00,45,60,14,4,18,6
+Pimpri-Chinchwad,Park Street Wakad  Pimpri Chinchwad - MPCB,14-12-2026 11:00:00,,,,,53,39
+Pimpri-Chinchwad,Transport Nagar-Nigdi  Pimpri-Chinchwad - IITM,14-12-2026 11:00:00,124,162,93,,49,12
+Pimpri-Chinchwad,Bhumkar Nagar  Pimpri-Chinchwad - IITM,14-12-2026 11:00:00,168,136,91,,74,8
+Pimpri-Chinchwad,Thergaon  Pimpri Chinchwad - MPCB,14-12-2026 11:00:00,86,111,73,2,55,22
+Pimpri-Chinchwad,Bhosari  Pimpri-Chinchwad - IITM,14-12-2026 11:00:00,161,147,83,,94,8
+Pimpri-Chinchwad,Gavalinagar  Pimpri Chinchwad - MPCB,14-12-2026 11:00:00,129,113,44,1,63,10
+Mumbai,Mulund West  Mumbai - MPCB,14-12-2026 11:00:00,66,97,21,,,
+Mumbai,Kurla  Mumbai - MPCB,14-12-2026 11:00:00,77,107,2,39,,29
+Mumbai,Khindipada-Bhandup West  Mumbai - IITM,14-12-2026 11:00:00,50,87,21,14,53,17
+Mumbai,Kherwadi_Bandra East  Mumbai - MPCB,14-12-2026 11:00:00,38,96,37,4,37,10
+Mumbai,Navy Nagar-Colaba  Mumbai - IITM,14-12-2026 11:00:00,85,109,100,21,20,27
+Nagpur,Ambazari  Nagpur - MPCB,14-12-2026 11:00:00,92,84,21,15,24,42
+Nagpur,Mahal  Nagpur - MPCB,14-12-2026 11:00:00,110,109,24,11,14,19
+Nagpur,Ram Nagar  Nagpur - MPCB,14-12-2026 11:00:00,116,99,19,17,26,19
+Mira-Bhayandar,Bhayandar West  Mira-Bhayandar - MPCB,14-12-2026 11:00:00,60,86,23,4,31,9
+Mira-Bhayandar,Bhayandar East  Mira-Bhayandar-MPCB,14-12-2026 11:00:00,74,101,46,43,34,38
+Mumbai,Colaba  Mumbai - MPCB,14-12-2026 11:00:00,57,90,13,18,,
+Mumbai,Malad West  Mumbai - IITM,14-12-2026 11:00:00,83,90,39,10,31,17
+Mumbai,Mazgaon  Mumbai - IITM,14-12-2026 11:00:00,75,115,71,7,57,34
+Mumbai,Bandra Kurla Complex  Mumbai - IITM,14-12-2026 11:00:00,124,115,57,19,39,3
+Mumbai,Deonar  Mumbai - IITM,14-12-2026 11:00:00,108,107,45,6,46,7
+Ambernath,Chinchpada  Ambernath - MPCB,14-12-2026 11:00:00,56,108,7,28,32,52
+Amravati,Shivneri Colony  Amravati - MPCB,14-12-2026 11:00:00,52,89,14,10,18,28
+Aurangabad,More Chowk Waluj  Aurangabad - MPCB,14-12-2026 11:00:00,49,52,17,3,64,38
+Aurangabad,MIDC Chilkalthana  Aurangabad - MPCB,14-12-2026 11:00:00,47,50,72,7,25,23
+Aurangabad,Rachnakar Colony  Aurangabad - MPCB,14-12-2026 11:00:00,70,90,23,2,64,13
+Badlapur,Katrap  Badlapur - MPCB,14-12-2026 11:00:00,,78,,5,36,1
+Beed,Bir  Beed - MPCB,14-12-2026 11:00:00,64,86,52,23,48,19
+Mumbai,Sion  Mumbai - MPCB,14-12-2026 11:00:00,,,49,4,16,31
+Mumbai,Bandra Kurla Complex  Mumbai - MPCB,14-12-2026 11:00:00,85,98,41,2,21,5
+Mumbai,Borivali East  Mumbai - IITM,14-12-2026 11:00:00,103,98,33,,32,18
+Mumbai,Byculla  Mumbai - BMC,14-12-2026 11:00:00,37,68,41,5,57,8
+Mumbai,Borivali East  Mumbai - MPCB,14-12-2026 11:00:00,47,52,10,17,7,
+Mumbai,Sewri  Mumbai - BMC,14-12-2026 11:00:00,51,81,64,6,39,9
+Jalgaon,Prabhat Colony  Jalgaon - MPCB,14-12-2026 11:00:00,50,63,17,4,23,40
+Kalyan,Khadakpada  Kalyan - MPCB,14-12-2026 11:00:00,73,86,37,,,8
+Kalyan,Pimpleshwar Mandir  Kalyan - MPCB,14-12-2026 11:00:00,73,75,9,10,49,12
+Kolhapur,Shivaji University  Kolhapur - MPCB,14-12-2026 11:00:00,52,61,42,1,41,17
+Latur,Sawe Wadi  Latur - MPCB,14-12-2026 11:00:00,123,101,21,7,16,28
+Mahad,Kamble Tarf Birwadi  Mahad - MPCB,14-12-2026 11:00:00,110,113,28,20,25,9
+Malegaon,Mahesh Nagar  Malegaon - MPCB,14-12-2026 11:00:00,118,108,30,4,14,22
+Mumbai,Kandivali West  Mumbai - BMC,14-12-2026 11:00:00,61,73,5,6,26,20
+Mumbai,Worli  Mumbai - MPCB,14-12-2026 11:00:00,67,,37,6,63,14
+Mumbai,Siddharth Nagar-Worli  Mumbai - IITM,14-12-2026 11:00:00,51,110,49,,2,15
+Mumbai,Ghatkopar  Mumbai - BMC,14-12-2026 11:00:00,40,102,19,2,7,5
+Belapur,CBD Belapur  Belapur - MPCB,14-12-2026 11:00:00,68,97,39,10,25,16
+Bhiwandi,Gokul Nagar  Bhiwandi - MPCB,14-12-2026 11:00:00,68,81,29,8,32,7
+Chandrapur,Chauhan Colony  Chandrapur - MPCB,14-12-2026 11:00:00,184,133,17,26,11,44
+Dhule,Deopur  Dhule - MPCB,14-12-2026 11:00:00,71,121,34,4,14,15
+Nashik,Gangapur Road  Nashik - MPCB,14-12-2026 11:00:00,39,62,14,,46,17
+Nashik,MIDC Ambad  Nashik - MPCB,14-12-2026 11:00:00,64,89,21,10,34,17
+Nashik,Hirawadi  Nashik - MPCB,14-12-2026 11:00:00,66,86,8,24,41,21
+Navi Mumbai,Tondare-Taloja  Navi Mumbai - MPCB,14-12-2026 11:00:00,67,87,16,3,26,7
+Ajmer,Civil Lines   Ajmer - RSPCB,14-12-2026 11:00:00,61,82,17,6,20,12
+Alwar,Moti Doongri  Alwar - RSPCB,14-12-2026 11:00:00,74,81,49,21,83,8
+Alwar,Vigyan Nagar  Alwar - RSPCB,14-12-2026 11:00:00,66,57,20,7,5,18
+Banswara,Rati Talai  Banswara - RSPCB,14-12-2026 11:00:00,37,79,22,5,14,39
+Baran,Bamboliya  Baran - RSPCB,14-12-2026 11:00:00,105,92,36,13,40,50
+Barmer,Railway Colony  Barmer - RSPCB,14-12-2026 11:00:00,47,68,18,6,17,76
+Bharatpur,Krishna Nagar  Bharatpur - RSPCB,14-12-2026 11:00:00,64,75,16,3,16,34
+Bhiwadi,RIICO Ind. Area III  Bhiwadi - RSPCB,14-12-2026 11:00:00,132,104,38,10,43,15
+Bhiwadi,Vasundhara Nagar_UIT  Bhiwadi - RSPCB,14-12-2026 11:00:00,166,123,33,6,31,53
+Bikaner,MM Ground  Bikaner - RSPCB,14-12-2026 11:00:00,126,163,48,3,45,45
+Bundi,New Colony  Bundi - RSPCB,14-12-2026 11:00:00,74,86,138,16,40,48
+Chittorgarh,Shastri Nagar  Chittorgarh - RSPCB,14-12-2026 11:00:00,197,150,34,7,56,54
+Churu,Subash Chowk  Churu - RSPCB,14-12-2026 11:00:00,72,99,20,5,46,34
+Dausa,Khatikan Mohalla  Dausa - RSPCB,14-12-2026 11:00:00,47,84,33,3,40,27
+Deeg,Shyopura  Deeg-RSPCB,14-12-2026 11:00:00,58,66,25,6,13,12
+Dholpur,Raja Ganj  Dholpur - RSPCB,14-12-2026 11:00:00,73,83,29,6,56,35
+Dungarpur,Bhoiwada  Dungarpur - RSPCB,14-12-2026 11:00:00,95,95,22,5,29,27
+Barbil,Forest Office  Barbil - OSPCB,14-12-2026 11:00:00,55,52,7,16,8,27
+Bhubaneswar,Lingraj Mandir  Bhubaneswar - OSPCB,14-12-2026 11:00:00,54,59,16,8,8,17
+Bileipada,Tata Township  Bileipada - OSPCB,14-12-2026 11:00:00,53,65,15,10,36,13
+Brajrajnagar,GM Office  Brajrajnagar - OSPCB,14-12-2026 11:00:00,21,30,7,18,62,42
+Byasanagar,Ferro Chrome Colony  Byasanagar - OSPCB,14-12-2026 11:00:00,48,60,8,7,8,24
+Cuttack,CDA Area  Cuttack - OSPCB,14-12-2026 11:00:00,52,61,5,7,41,11
+Keonjhar,Jagamohanpur  Keonjhar - OSPCB,14-12-2026 11:00:00,56,95,14,20,106,9
+Tensa,Barsua Iron Ore Mines  Tensa - OSPCB,14-12-2026 11:00:00,69,,,26,38,24
+Amritsar,Golden Temple  Amritsar - PPCB,14-12-2026 11:00:00,126,142,30,15,26,15
+Jalandhar,Civil Line  Jalandhar - PPCB,14-12-2026 11:00:00,117,125,65,17,64,22
+Khanna,Kalal Majra  Khanna - PPCB,14-12-2026 11:00:00,112,88,23,13,74,25
+Mandi Gobindgarh,RIMT University  Mandi Gobindgarh - PPCB,14-12-2026 11:00:00,78,107,20,18,48,33
+Patiala,Model Town  Patiala - PPCB,14-12-2026 11:00:00,47,75,16,9,29,67
+Rupnagar,Ratanpura  Rupnagar - Ambuja Cements,14-12-2026 11:00:00,29,32,27,10,40,
+Pimpri-Chinchwad,Savta Mali Nagar  Pimpri-Chinchwad - IITM,14-12-2026 11:00:00,91,134,33,,55,29
+Pune,Dhankawadi  Pune - IITM,14-12-2026 11:00:00,124,151,38,,15,
+Pune,Savitribai Phule Pune University  Pune - MPCB,14-12-2026 11:00:00,70,110,15,5,73,6
+Pune,Revenue Colony-Shivajinagar  Pune - IITM,14-12-2026 11:00:00,100,113,80,17,,14
+Pune,Panchawati_Pashan  Pune - IITM,14-12-2026 11:00:00,69,96,23,,53,12
+Pune,Mhada Colony  Pune - IITM,14-12-2026 11:00:00,126,157,83,,75,8
+Pune,Katraj Dairy  Pune - MPCB,14-12-2026 11:00:00,78,96,52,4,48,16
+Hanumangarh,Housing Board  Hanumangarh - RSPCB,14-12-2026 11:00:00,167,175,14,10,43,48
+Jaipur,Adarsh Nagar  Jaipur - RSPCB,14-12-2026 11:00:00,92,87,46,23,18,41
+Jaipur,Shastri Nagar  Jaipur - RSPCB,14-12-2026 11:00:00,76,70,51,21,28,77
+Jaipur,Police Commissionerate  Jaipur - RSPCB,14-12-2026 11:00:00,90,75,29,24,29,45
+Jaipur,RIICO Sitapura  Jaipur - RSPCB,14-12-2026 11:00:00,91,99,57,5,57,77
+Jaipur,Mansarovar Sector-12  Jaipur - RSPCB,14-12-2026 11:00:00,56,73,31,4,26,51
+Jaipur,Gandhi Nagar  Jaipur-RSPCB,14-12-2026 11:00:00,30,48,40,5,25,10
+Jaisalmer,Sadar Bazar  Jaisalmer - RSPCB,14-12-2026 11:00:00,160,183,68,5,30,26
+Sangli,Vijay Nagar  Sangli - MPCB,14-12-2026 11:00:00,47,102,16,5,30,14
+Satara,Koyana Nagar  Satara - MPCB,14-12-2026 11:00:00,41,52,39,6,36,41
+Solapur,Dnyaneshwar Nagar  Solapur - MPCB,14-12-2026 11:00:00,,,,,32,49
+Solapur,Ratandeep Housing Society  Solapur - MPCB,14-12-2026 11:00:00,118,107,81,10,41,42
+Thane,Kasarvadavali  Thane - MPCB,14-12-2026 11:00:00,,92,,3,38,4
+Ulhasnagar,Vithalwadi  Ulhasnagar - MPCB,14-12-2026 11:00:00,62,93,1,5,26,34
+Paradeep,Nua Sandhakuda  Paradeep - OSPCB,14-12-2026 11:00:00,127,95,10,21,16,13
+Rairangpur,Divisional Forest Office  Rairangpur - OSPCB,14-12-2026 11:00:00,59,88,,12,33,17
+Rourkela,Raghunathpali  Rourkela - OSPCB,14-12-2026 11:00:00,157,109,9,5,32,4
+Suakati,OMC Colony  Suakati - OSPCB,14-12-2026 11:00:00,110,100,10,15,23,38
+Talcher,Talcher Coalfields Talcher - OSPCB,14-12-2026 11:00:00,179,145,27,33,16,28
+Vasai-Virar,Mulgaon  Vasai-Virar - MPCB,14-12-2026 11:00:00,55,58,18,12,5,51
+Byrnihat,15th Mile-Nongthymmai  Byrnihat -Meghalaya PCB,14-12-2026 11:00:00,50,165,,7,3,
+Shillong,JN Stadium  Shillong - Meghalaya PCB,14-12-2026 11:00:00,,,0,63,24,10
+Aizawl,Sikulpuikawn  Aizawl - Mizoram PCB,14-12-2026 11:00:00,21,61,1,9,3,8
+Angul,Hakimapada  Angul - OSPCB,14-12-2026 11:00:00,95,94,32,23,64,24
+Khairthal,New Anaj Mandi  Khairthal - RSPCB,14-12-2026 11:00:00,,,,,10,46
+Kota,Dhanmandi  Kota - RSPCB,14-12-2026 11:00:00,86,105,30,27,34,56
+Kota,Nayapura  Kota - RSPCB,14-12-2026 11:00:00,74,75,26,11,14,60
+Kotputli,Govt ITI  Kotputli-RSPCB,14-12-2026 11:00:00,67,93,50,4,26,13
+Nagaur,Karni Colony  Nagaur - RSPCB,14-12-2026 11:00:00,68,127,27,5,27,48
+Neemrana,Behror Mobile Van  Neemrana - RSPCB,14-12-2026 11:00:00,69,105,19,6,32,30
+Pali,Indira Colony Vistar  Pali - RSPCB,14-12-2026 11:00:00,82,99,21,9,29,14
+Pratapgarh,Pragati Nagar  Pratapgarh - RSPCB,14-12-2026 11:00:00,133,111,22,2,26,50
+Agartala,Bardowali  Agartala - Tripura SPCB,14-12-2026 11:00:00,,97,12,24,29,5
+Agra,Shahjahan Garden  Agra - UPPCB,14-12-2026 11:00:00,57,96,20,57,73,32
+Agra,Rohta  Agra - UPPCB,14-12-2026 11:00:00,39,88,13,28,56,15
+Agra,Manoharpur  Agra - UPPCB,14-12-2026 11:00:00,72,93,31,18,16,6
+Agra,Sanjay Palace  Agra - UPPCB,14-12-2026 11:00:00,86,78,16,18,36,19
+Agra,Shastripuram  Agra - UPPCB,14-12-2026 11:00:00,40,68,13,37,31,4
+Baghpat,Sardar Patel Inter College  Baghpat - UPPCB,14-12-2026 11:00:00,85,98,24,8,25,13
+Jalore,Mudtra Sili  Jalore - RSPCB,14-12-2026 11:00:00,106,104,48,6,30,50
+Jhunjhunu,Indra Nagar  Jhunjhunu - RSPCB,14-12-2026 11:00:00,115,109,45,7,44,39
+Jodhpur,Mandor  Jodhpur - RSPCB,14-12-2026 11:00:00,42,80,20,3,30,63
+Jodhpur,Digari Kalan  Jodhpur - RSPCB,14-12-2026 11:00:00,94,,28,5,38,36
+Jodhpur,Jhalamand  Jodhpur - RSPCB,14-12-2026 11:00:00,59,86,29,4,23,49
+Jodhpur,Samrat Ashok Udhyan  Jodhpur - RSPCB,14-12-2026 11:00:00,71,110,56,6,28,68
+Karauli,Satyawati Vihar  Karauli - RSPCB,14-12-2026 11:00:00,62,69,42,10,26,25
+Gangtok,Zero Point GICI  Gangtok - SSPCB,14-12-2026 11:00:00,63,64,8,1,10,2
+Chennai,Manali Village  Chennai - TNPCB,14-12-2026 11:00:00,49,58,20,12,42,79
+Chennai,Manali  Chennai - CPCB,14-12-2026 11:00:00,,,14,,24,11
+Chennai,Perungudi  Chennai - TNPCB,14-12-2026 11:00:00,49,73,14,2,31,0
+Chennai,Royapuram  Chennai - TNPCB,14-12-2026 11:00:00,54,53,14,2,31,7
+Chennai,Arumbakkam  Chennai - TNPCB,14-12-2026 11:00:00,70,91,21,3,,
+Chennai,Kodungaiyur  Chennai - TNPCB,14-12-2026 11:00:00,71,71,14,6,53,31
+Coimbatore,SIDCO Kurichi  Coimbatore - TNPCB,14-12-2026 11:00:00,,,23,23,25,20
+Sawai Madhopur,Sahu Nagar  Sawai Madhopur - RSPCB,14-12-2026 11:00:00,97,95,31,12,32,41
+Sikar,Radhakishan Pura  Sikar - RSPCB,14-12-2026 11:00:00,68,119,26,6,44,58
+Sirohi,Vedhaynath Colony  Sirohi - RSPCB,14-12-2026 11:00:00,102,125,47,4,30,31
+Tonk,Shastri Nagar  Tonk - RSPCB,14-12-2026 11:00:00,153,199,41,4,17,34
+Udaipur,Ashok Nagar  Udaipur - RSPCB,14-12-2026 11:00:00,116,124,23,13,19,33
+Ghaziabad,New Tehsil-Loni  Ghaziabad-UPPCB,14-12-2026 11:00:00,213,134,19,4,37,20
+Ghaziabad,Wave City  Ghaziabad - UPPCB,14-12-2026 11:00:00,,,,,23,16
+Ghaziabad,Loni  Ghaziabad - UPPCB,14-12-2026 11:00:00,81,70,41,13,75,27
+Ghaziabad,Ved Vihar-Loni  Ghaziabad - UPPCB,14-12-2026 11:00:00,167,102,,1,,8
+Ghaziabad,Dasna Dehat  Ghaziabad-UPPCB,14-12-2026 11:00:00,92,98,28,,29,27
+Ghaziabad,Sanjay Nagar  Ghaziabad - UPPCB,14-12-2026 11:00:00,98,84,64,9,33,11
+Ghaziabad,Vasundhara  Ghaziabad - UPPCB,14-12-2026 11:00:00,,,,,41,14
+Gummidipoondi,Anthoni Pillai Nagar  Gummidipoondi - TNPCB,14-12-2026 11:00:00,93,79,17,18,,
+Thoothukudi,Meelavittan  Thoothukudi - TNPCB,14-12-2026 11:00:00,,51,18,2,31,30
+Hyderabad,IDA Pashamylaram  Hyderabad - TSPCB,14-12-2026 11:00:00,33,50,12,7,17,14
+Hyderabad,Nacharam_TSIIC IALA  Hyderabad - TSPCB,14-12-2026 11:00:00,40,76,13,12,24,21
+Hyderabad,Kompally Municipal Office  Hyderabad - TSPCB,14-12-2026 11:00:00,38,64,12,12,18,22
+Hyderabad,Zoo Park  Hyderabad - TSPCB,14-12-2026 11:00:00,59,87,8,,6,18
+Baraut,Nagar Palika Parishad  Baraut - UPPCB,14-12-2026 11:00:00,90,90,32,7,50,1
+Bareilly,Rajendra Nagar  Bareilly - UPPCB,14-12-2026 11:00:00,26,66,10,10,14,2
+Bulandshahr,Yamunapuram  Bulandshahr - UPPCB,14-12-2026 11:00:00,83,105,49,10,64,10
+Fatehpur Sikri,Dadupura  Fatehpur Sikri - UPPCB,14-12-2026 11:00:00,84,94,20,15,12,5
+Firozabad,Nagla Bhau  Firozabad - UPPCB,14-12-2026 11:00:00,67,69,17,42,30,12
+Firozabad,Vibhab Nagar  Firozabad - UPPCB,14-12-2026 11:00:00,123,110,19,6,27,1
+Hyderabad,IITH Kandi  Hyderabad - TSPCB,14-12-2026 11:00:00,55,80,16,14,38,25
+Hyderabad,Somajiguda  Hyderabad - TSPCB,14-12-2026 11:00:00,54,62,14,13,34,22
+Hyderabad,ECIL Kapra  Hyderabad - TSPCB,14-12-2026 11:00:00,54,79,13,10,32,17
+Hyderabad,Ramachandrapuram  Hyderabad - TSPCB,14-12-2026 11:00:00,41,66,13,14,36,19
+Hyderabad,ICRISAT Patancheru  Hyderabad - TSPCB,14-12-2026 11:00:00,52,56,14,6,12,4
+Hyderabad,Central University  Hyderabad - TSPCB,14-12-2026 11:00:00,42,36,14,14,34,19
+Greater Noida,Ghodi Bachheda  Greater Noida-UPPCB,14-12-2026 11:00:00,86,92,,4,7,20
+Greater Noida,Gaur Yamuna City  Greater Noida-UPPCB,14-12-2026 11:00:00,102,95,45,5,33,
+Greater Noida,Gautam Buddha University  Greater Noida-UPPCB,14-12-2026 11:00:00,98,76,38,10,28,27
+Greater Noida,Shiv Nadar University  Greater Noida-UPPCB,14-12-2026 11:00:00,87,104,42,6,41,21
+Greater Noida,Knowledge Park-III  Greater Noida - UPPCB,14-12-2026 11:00:00,74,80,28,9,38,31
+Greater Noida,Knowledge Park - V  Greater Noida - UPPCB,14-12-2026 11:00:00,92,80,76,8,9,26
+Greater Noida,Rauni  Greater Noida-UPPCB,14-12-2026 11:00:00,53,82,69,9,40,20
+Hapur,Anand Vihar  Hapur - UPPCB,14-12-2026 11:00:00,83,91,0,18,43,12
+Jhansi,Shivaji Nagar  Jhansi - UPPCB,14-12-2026 11:00:00,35,43,6,31,12,5
+Meerut,Sector-4C Shatabdi Nagar  Meerut-UPPCB,14-12-2026 11:00:00,135,129,46,25,37,11
+Meerut,Pallavpuram Phase 2  Meerut - UPPCB,14-12-2026 11:00:00,55,67,53,23,28,8
+Moradabad,Kashiram Nagar  Moradabad - UPPCB,14-12-2026 11:00:00,,57,25,21,32,14
+Moradabad,Transport Nagar  Moradabad - UPPCB,14-12-2026 11:00:00,44,53,24,27,37,8
+Moradabad,Employment Office  Moradabad - UPPCB,14-12-2026 11:00:00,36,54,23,44,13,21
+Moradabad,Eco Herbal Park  Moradabad - UPPCB,14-12-2026 11:00:00,85,66,42,7,7,17
+Moradabad,Jigar Colony  Moradabad - UPPCB,14-12-2026 11:00:00,46,86,24,98,40,16
+Moradabad,Buddhi Vihar  Moradabad - UPPCB,14-12-2026 11:00:00,38,51,29,34,10,18
+Noida,Sector-62  Noida - IITM,14-12-2026 11:00:00,155,126,47,,81,12
+Noida,Sector-116  Noida - UPPCB,14-12-2026 11:00:00,89,65,90,17,47,22
+Noida,Sector-110  Noida-UPPCB,14-12-2026 11:00:00,134,102,36,11,17,7
+Prayagraj,Nagar Nigam  Prayagraj - UPPCB,14-12-2026 11:00:00,39,58,5,14,29,12
+Prayagraj,Motilal Nehru NIT  Prayagraj - UPPCB,14-12-2026 11:00:00,53,122,12,37,10,13
+Prayagraj,Jhunsi  Prayagraj - UPPCB,14-12-2026 11:00:00,53,75,6,36,30,21
+Raebareli,Indira Nagar  Raebareli - NTPC Unchahar,14-12-2026 11:00:00,90,90,81,11,81,18
+Varanasi,IESD Banaras Hindu University  Varanasi - UPPCB,14-12-2026 11:00:00,52,86,14,31,10,20
+Varanasi,Ardhali Bazar  Varanasi - UPPCB,14-12-2026 11:00:00,81,106,49,34,44,13
+Varanasi,Bhelupur  Varanasi - UPPCB,14-12-2026 11:00:00,53,111,17,35,15,11
+Vrindavan,Omex Eternity  Vrindavan - UPPCB,14-12-2026 11:00:00,42,50,27,18,15,17
+Dehradun,Doon University  Dehradun - UKPCB,14-12-2026 11:00:00,77,72,11,2,35,14
+Kashipur,Govt. Girls Inter College  Kashipur - UKPCB,14-12-2026 11:00:00,,,18,,,1
+Asansol,Mahabir Colliery  Asansol - WBPCB,14-12-2026 11:00:00,250,127,4,15,50,9
+Lucknow,Gomti Nagar  Lucknow - UPPCB,14-12-2026 11:00:00,67,56,7,16,29,24
+Lucknow,B R Ambedkar University  Lucknow - UPPCB,14-12-2026 11:00:00,,32,14,21,20,9
+Mathura,Pali Dungra  Mathura - UPPCB,14-12-2026 11:00:00,76,87,25,15,22,5
+Meerut,Ganga Nagar  Meerut - UPPCB,14-12-2026 11:00:00,56,86,47,14,38,11
+Meerut,Jai Bhim Nagar  Meerut - UPPCB,14-12-2026 11:00:00,51,70,27,5,47,4
+Asansol,Evelyn Lodge  Asansol - WBPCB,14-12-2026 11:00:00,180,118,22,7,24,26
+Asansol,Trivenidevi Bhalotia College  Asansol - WBPCB,14-12-2026 11:00:00,152,111,55,13,83,13
+Barrackpore,SVSPA Campus  Barrackpore - WBPCB,14-12-2026 11:00:00,97,90,24,20,80,27
+Durgapur,Mahishkapur Road_B-Zone  Durgapur - WBPCB,14-12-2026 11:00:00,141,91,11,13,45,23
+Durgapur,PCBL Residential Complex  Durgapur - WBPCB,14-12-2026 11:00:00,133,109,35,22,35,34
+Muzaffarnagar,New Mandi  Muzaffarnagar - UPPCB,14-12-2026 11:00:00,89,78,13,13,22,42
+Muzaffarnagar,Budhana Mod Khanjahanpur  Muzaffarnagar-UPPCB,14-12-2026 11:00:00,94,85,19,4,30,19
+Noida,Sector-150  Noida-UPPCB,14-12-2026 11:00:00,97,112,62,10,62,7
+Noida,Sector-143  Noida-UPPCB,14-12-2026 11:00:00,69,91,89,8,34,15
+Noida,Sector-125  Noida - UPPCB,14-12-2026 11:00:00,93,72,28,11,16,20
+Howrah,Dasnagar  Howrah - WBPCB,14-12-2026 11:00:00,66,59,9,20,64,28
+Howrah,Botanical Garden  Howrah - WBPCB,14-12-2026 11:00:00,58,58,0,11,19,20
+Howrah,Belur Math  Howrah - WBPCB,14-12-2026 11:00:00,125,111,54,18,34,16
+Howrah,Ghusuri  Howrah - WBPCB,14-12-2026 11:00:00,128,124,53,15,49,4
+Kanpur,Nehru Nagar  Kanpur - UPPCB,14-12-2026 11:00:00,61,55,54,11,67,4
+Khora,Prashant Garden  Khora - UPPCB,14-12-2026 11:00:00,86,80,41,14,17,17
+Lucknow,Lalbagh  Lucknow - CPCB,14-12-2026 11:00:00,87,124,46,10,53,14
+Kolkata,Bidhannagar  Kolkata - WBPCB,14-12-2026 11:00:00,67,80,17,7,84,28
+Kolkata,Victoria  Kolkata - WBPCB,14-12-2026 11:00:00,83,118,16,18,33,22
+Kolkata,Rabindra Bharati University  Kolkata - WBPCB,14-12-2026 11:00:00,43,58,44,9,47,20
+Kolkata,Rabindra Sarobar  Kolkata - WBPCB,14-12-2026 11:00:00,60,63,33,8,45,14
+Kolkata,Ballygunge  Kolkata - WBPCB,14-12-2026 11:00:00,77,83,36,6,43,12
+Kolkata,Jadavpur  Kolkata - WBPCB,14-12-2026 11:00:00,79,89,18,6,50,6
+Chhapra,Darshan Nagar  Chhapra - BSPCB,14-12-2026 11:00:00,98,120,2,20,18,6
+Gaya,SFTI Kusdihra  Gaya - BSPCB,14-12-2026 11:00:00,94,97,33,17,15,34
+Munger,Town Hall  Munger - BSPCB,14-12-2026 11:00:00,66,145,16,47,45,34
+Nagaon,Christianpatty  Nagaon - PCBA,14-12-2026 11:00:00,80,70,1,13,23,12
+Aurangabad,Gurdeo Nagar  Aurangabad - BSPCB,14-12-2026 11:00:00,136,127,7,13,4,14
+Kadapa,Yerramukkapalli  Kadapa - APPCB,14-12-2026 11:00:00,47,31,30,10,50,13
+Jehanabad,East Gandhi Maidan  Jehanabad-BSPCB,14-12-2026 11:00:00,155,116,5,30,48,5
+Madhubani,Bhoop Narayan Singh Colony  Madhubani - BSPCB,14-12-2026 11:00:00,156,220,1,8,34,72
+Visakhapatnam,Malkapuram  Visakhapatnam-Port Authority,14-12-2026 11:00:00,109,78,,46,105,1
+Delhi,Shadipur  Delhi - CPCB,14-12-2026 11:00:00,121,96,62,14,16,33
+Delhi,Ashok Vihar  Delhi - DPCC,14-12-2026 11:00:00,265,155,31,29,70,12
+Patna,DRM Office Danapur  Patna - BSPCB,14-12-2026 11:00:00,74,85,20,9,38,11
+Delhi,Bawana  Delhi - DPCC,14-12-2026 11:00:00,288,159,20,10,57,8
+Delhi,Jahangirpuri  Delhi - DPCC,14-12-2026 11:00:00,298,171,53,14,81,12
+Delhi,DTU  Delhi - CPCB,14-12-2026 11:00:00,260,127,38,13,24,6
+Delhi,Anand Vihar  Delhi - DPCC,14-12-2026 11:00:00,150,121,24,26,72,12
+Kunjemura,OP Jindal School  Kunjemura - CECB,14-12-2026 11:00:00,55,93,30,26,19,20
+Raipur,AIIMS  Raipur - CECB,14-12-2026 11:00:00,54,80,21,5,44,17
+Vadodara,Bapunagar  Vadodara - Nexteng Enviro,14-12-2026 11:00:00,81,75,15,14,100,5
+Sonipat,Murthal  Sonipat - HSPCB,14-12-2026 11:00:00,108,85,7,29,29,14
+Baddi,HIMUDA Complex Phase-1  Baddi - HPPCB,14-12-2026 11:00:00,171,123,,21,2,6
+Manesar,Sector-2 IMT  Manesar - HSPCB,14-12-2026 11:00:00,79,70,38,7,22,28
+Panchkula,Sector-6  Panchkula - HSPCB,14-12-2026 11:00:00,115,,30,13,40,55
+Fatehabad,Huda Sector  Fatehabad - HSPCB,14-12-2026 11:00:00,,128,25,17,50,52
+Ahmedabad,Maninagar  Ahmedabad - GPCB,14-12-2026 11:00:00,104,105,27,52,44,23
+Gandhinagar,Sector-10  Gandhinagar - GPCB,14-12-2026 11:00:00,100,113,13,8,34,9
+Gandhinagar,GIFT City  Gandhinagar - IITM,14-12-2026 11:00:00,77,111,39,15,61,15
+Delhi,Nangloi  Delhi-DPCC,14-12-2026 11:00:00,69,96,54,10,31,34
+Delhi,R K Puram  Delhi - DPCC,14-12-2026 11:00:00,247,135,64,6,104,10
+Delhi,Cantonment Area  Delhi - DPCC,14-12-2026 11:00:00,116,90,21,3,32,3
+Delhi,IMD Lodhi Road  Delhi - IITM,14-12-2026 11:00:00,150,106,26,,29,33
+Hubballi,Lingaraj Nagar  Hubballi - KSPCB,14-12-2026 11:00:00,45,64,10,3,36,19
+Karwar,KHB Colony  Karwar - KSPCB,14-12-2026 11:00:00,64,73,11,,,
+Madikeri,Stuart Hill  Madikeri - KSPCB,14-12-2026 11:00:00,35,38,2,7,,2
+Shivamogga,Vinoba Nagara  Shivamogga - KSPCB,14-12-2026 11:00:00,47,68,20,4,27,15
+Eloor,Udyogamandal  Eloor - Kerala PCB,14-12-2026 11:00:00,,,,,31,18
+Bhopal,Paryavaran Parisar  Bhopal - MPPCB,14-12-2026 11:00:00,94,105,46,3,23,17
+Maihar,Sahilara  Maihar - KJS Cements,14-12-2026 11:00:00,35,59,12,,,
+Bengaluru,Silk Board  Bengaluru - KSPCB,14-12-2026 11:00:00,,,,,34,30
+Bengaluru,Bapuji Nagar  Bengaluru - KSPCB,14-12-2026 11:00:00,44,66,23,20,15,34
+Amravati,Shri Shivaji Science College  Amravati - MPCB,14-12-2026 11:00:00,65,112,21,11,24,38
+Bengaluru,Jayanagar 5th Block  Bengaluru - KSPCB,14-12-2026 11:00:00,111,96,23,13,27,24
+Chamarajanagar,Urban  Chamarajanagar - KSPCB,14-12-2026 11:00:00,24,39,20,3,18,15
+Gwalior,Deen Dayal Nagar  Gwalior - MPPCB,14-12-2026 11:00:00,108,86,52,15,47,55
+Kolhapur,Sinchan Bhavan  Kolhapur - MPCB,14-12-2026 11:00:00,62,,15,3,14,16
+Navi Mumbai,Kopripada-Vashi  Navi Mumbai - MPCB,14-12-2026 11:00:00,72,99,27,10,39,12
+Chandrapur,MIDC Khutala  Chandrapur - MPCB,14-12-2026 11:00:00,179,98,12,20,40,30
+Dombivli,Kalu Nagar  Dombivli - MPCB,14-12-2026 11:00:00,73,84,19,14,42,16
+Hingoli,Ashta Vinayak Nagar  Hingoli - MPCB,14-12-2026 11:00:00,,50,14,12,23,84
+Jalna,Old MIDC  Jalna - MPCB,14-12-2026 11:00:00,50,79,32,8,25,43
+Pune,Hadapsar  Pune - IITM,14-12-2026 11:00:00,221,155,94,,78,4
+Solapur,Railway Lines  Solapur - MPCB (Formerly know as Solapur  Solapur - MPCB),14-12-2026 11:00:00,92,144,79,10,64,59
+Nagpur,Opp GPO Civil Lines  Nagpur - MPCB,14-12-2026 11:00:00,117,101,24,42,27,35
+Nashik,Pandav Nagari  Nashik - MPCB,14-12-2026 11:00:00,45,92,16,7,27,15
+Mumbai,Chakala-Andheri East  Mumbai - IITM,14-12-2026 11:00:00,88,117,31,6,36,20
+Mumbai,Mindspace-Malad West  Mumbai - MPCB,14-12-2026 11:00:00,67,98,24,19,15,18
+Mumbai,Shivaji Nagar  Mumbai - BMC,14-12-2026 11:00:00,146,135,15,9,49,40
+Mumbai,Powai  Mumbai - MPCB,14-12-2026 11:00:00,46,80,11,11,,
+Mumbai,Chembur  Mumbai - MPCB,14-12-2026 11:00:00,54,79,49,6,29,10
+Ludhiana,Punjab Agricultural University  Ludhiana - PPCB,14-12-2026 11:00:00,76,88,17,16,43,21
+Bhubaneswar,Patia  Bhubaneswar - OSPCB,14-12-2026 11:00:00,32,47,18,15,30,17
+Nayagarh,Dabuna  Nayagarh - OSPCB,14-12-2026 11:00:00,117,93,14,6,27,15
+Kota,Shrinath Puram  Kota - RSPCB,14-12-2026 11:00:00,129,106,20,9,21,26
+Shillong,Lumpyngngad  Shillong - Meghalaya PCB,14-12-2026 11:00:00,,,1,8,12,62
+Balasore,Kalidaspur  Balasore - OSPCB,14-12-2026 11:00:00,67,56,7,14,73,60
+Baripada,Meher Colony  Baripada - OSPCB,14-12-2026 11:00:00,134,114,19,8,62,31
+Jaipur,Sector-2 Murlipura  Jaipur - RSPCB,14-12-2026 11:00:00,53,87,37,10,55,40
+Jhalawar,Rajlaxmi Nagar  Jhalawar - RSPCB,14-12-2026 11:00:00,167,136,55,17,18,52
+Jodhpur,Collectorate  Jodhpur - RSPCB,14-12-2026 11:00:00,55,104,22,7,30,38
+Bhilwara,Pratap Nagar  Bhilwara - RSPCB,14-12-2026 11:00:00,124,95,34,25,19,49
+Thane,Upvan Fort  Thane - MPCB,14-12-2026 11:00:00,62,72,12,7,14,22
+Ulhasnagar,Sidhi Vinayak Nagar  Ulhasnagar - MPCB,14-12-2026 11:00:00,,,,,13,37
+Vasai-Virar,Bolinj  Vasai-Virar - MPCB,14-12-2026 11:00:00,65,81,25,5,37,50
+Vasai-Virar,Golani Naka  Vasai-Virar - MPCB,14-12-2026 11:00:00,,,,,102,4
+Rourkela,Sector-2  Rourkela - OSPCB,14-12-2026 11:00:00,,,,,10,
+Rourkela,Fertilizer Township  Rourkela - OSPCB,14-12-2026 11:00:00,79,78,,12,28,
+Puducherry,Jawahar Nagar  Puducherry - PPCC,14-12-2026 11:00:00,51,47,19,8,30,21
+Kanpur,FTI Kidwai Nagar  Kanpur - UPPCB,14-12-2026 11:00:00,46,80,25,31,36,13
+Kanpur,NSI Kalyanpur  Kanpur - UPPCB,14-12-2026 11:00:00,,83,26,31,31,15
+Khurja,Kalindi Kunj  Khurja - UPPCB,14-12-2026 11:00:00,107,105,13,10,24,5
+Lucknow,Kukrail Picnic Spot-1  Lucknow - UPPCB,14-12-2026 11:00:00,24,,32,27,17,37
+Lucknow,Kendriya Vidyalaya  Lucknow - CPCB,14-12-2026 11:00:00,76,83,55,4,48,3
+Ghaziabad,Govindpuram  Ghaziabad - UPPCB,14-12-2026 11:00:00,66,67,56,5,36,13
+Gorakhpur,Madan Mohan Malaviya University of Technology  Gorakhpur - UPPCB,14-12-2026 11:00:00,65,48,11,48,6,12
+Chennai,Velachery Res. Area  Chennai - CPCB,14-12-2026 11:00:00,57,97,14,4,50,
+Hyderabad,Sanathnagar  Hyderabad - TSPCB,14-12-2026 11:00:00,95,,8,5,28,16
+Hyderabad,New Malakpet  Hyderabad - TSPCB,14-12-2026 11:00:00,54,61,14,10,25,16
+Agra,Sector-3B Avas Vikas Colony  Agra - UPPCB,14-12-2026 11:00:00,46,92,18,16,23,1
+Ghaziabad,Indirapuram  Ghaziabad - UPPCB,14-12-2026 11:00:00,104,93,39,,25,7
+Rajsamand,Dhoinda  Rajsamand - RSPCB,14-12-2026 11:00:00,88,69,43,5,22,64
+Anpara,ATP Colony  Anpara - UPPCB,14-12-2026 11:00:00,131,127,39,18,26,28
+Bareilly,Civil Lines  Bareilly - UPPCB,14-12-2026 11:00:00,48,49,6,10,36,2
+Lucknow,Talkatora District Industries Center  Lucknow - CPCB,14-12-2026 11:00:00,58,71,51,5,37,19
+Meerut,MIET College  Meerut - UPPCB,14-12-2026 11:00:00,84,77,23,5,37,6
+Noida,Sector-39  Noida-UPPCB,14-12-2026 11:00:00,84,104,35,17,28,7
+Noida,Sector-1  Noida - UPPCB,14-12-2026 11:00:00,120,104,117,7,35,22
+Raebareli,Anand Nagar  Raebareli - UPPCB,14-12-2026 11:00:00,44,53,29,11,40,15
+Varanasi,Maldahiya  Varanasi - UPPCB,14-12-2026 11:00:00,71,77,15,29,16,8
+Vrindavan,Chhatikara  Vrindavan - UPPCB,14-12-2026 11:00:00,76,107,,17,3,11
+Asansol,Asansol Court Area  Asansol - WBPCB,14-12-2026 11:00:00,183,127,35,18,27,27
+Durgapur,Womens College_City Center  Durgapur - WBPCB,14-12-2026 11:00:00,132,135,21,18,90,17
+Haldia,Priyambada Housing Estate  Haldia - WBPCB,14-12-2026 11:00:00,108,114,16,13,64,18
+Kolkata,Fort William  Kolkata - WBPCB,14-12-2026 11:00:00,84,96,20,13,44,20
+Siliguri,Ward-32 Bapupara  Siliguri - WBPCB,14-12-2026 11:00:00,99,111,76,13,42,11
+Silchar,Tarapur  Silchar - PCBA,14-12-2026 11:00:00,41,46,19,6,29,5
+Raipur,Bhatagaon New ISBT  Raipur - CECB,14-12-2026 11:00:00,29,61,35,3,26,1
+Delhi,NIH Narela  Delhi - DPCC,14-12-2026 11:00:00,135,93,30,5,31,12
+Delhi,Pusa  Delhi - DPCC,14-12-2026 11:00:00,275,181,15,11,80,10
+Bhopal,Idgah Hills  Bhopal - MPPCB,14-12-2026 11:00:00,107,113,24,9,15,50
+Bengaluru,Hebbal  Bengaluru - KSPCB,14-12-2026 11:00:00,68,98,,30,30,50
+Nanded,Sneh Nagar  Nanded - MPCB,14-12-2026 11:00:00,105,111,16,11,23,53
+Kohima,PWD Junction  Kohima - NPCB,14-12-2026 11:00:00,39,36,,66,6,0
+Gajraula,Rajanpur  Gajraula - UPPCB,14-12-2026 11:00:00,69,75,21,6,46,9
+Perundurai,SIPCOT Industrial Park  Perundurai - TNPCB,14-12-2026 11:00:00,44,58,15,10,39,24
+Hyderabad,Kokapet  Hyderabad - TSPCB,14-12-2026 11:00:00,50,67,12,7,21,15
+Howrah,Padmapukur  Howrah - WBPCB,14-12-2026 11:00:00,70,88,41,9,53,18
