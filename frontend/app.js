@@ -86,7 +86,7 @@ async function loadDashboard() {
   button.innerHTML = '<span>↻</span> Processing…';
   $('status').textContent = 'Reading the saved CPCB dataset and processing station readings…';
   try {
-    const response = await fetch('/api/refresh');
+    const response = await fetch('https://airscope-india.onrender.com/api/refresh');
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || 'Could not process the CPCB dataset.');
     show(data);
